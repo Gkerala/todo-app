@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1000" width="720" height="1000" role="img" aria-label="브라우저로 접속하면 모드를 확인하고, Supabase 모드면 회원가입과 로그인 뒤 토큰을 받으며, 할 일 조작은 토큰 확인과 입력 검사를 거쳐 DB에 저장되고 목록이 다시 그려지는 흐름">
+<defs>
+  <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c8aa6e"/></marker>
+  <marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0ac8b9"/></marker>
+  <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e84057"/></marker>
+  <linearGradient id="gh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0e6d2"/><stop offset="1" stop-color="#c8aa6e"/></linearGradient>
+  <linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2236"/><stop offset="1" stop-color="#0a1428"/></linearGradient>
+</defs>
+<rect width="720" height="1000" rx="10" fill="#0a1428"/>
+<rect x="1" y="1" width="718" height="998" rx="10" fill="none" stroke="#463714" stroke-width="2"/>
+
+<g font-family="Noto Sans KR, Malgun Gothic, sans-serif" text-anchor="middle">
+
+<!-- 줄기 화살표 -->
+<g stroke="#c8aa6e" stroke-width="2" fill="none" marker-end="url(#ag)">
+  <path d="M330 68V96"/>
+  <path d="M330 154V182"/>
+  <path d="M330 276V304"/>
+  <path d="M330 362V390"/>
+  <path d="M330 448V476"/>
+  <path d="M330 534V562"/>
+  <path d="M330 620V648"/>
+  <path d="M330 706V734"/>
+  <path d="M330 792V820"/>
+  <path d="M330 878V906"/>
+</g>
+
+<!-- 시작 -->
+<rect x="180" y="20" width="300" height="48" rx="24" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="50" fill="#f0e6d2" font-size="16" font-weight="700">브라우저로 접속</text>
+
+<!-- 모드 확인 -->
+<rect x="180" y="98" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="122" fill="#f0e6d2" font-size="15" font-weight="700">저장 모드 확인</text>
+<text x="330" y="142" fill="#a09b8c" font-size="12">화면이 /api/config 요청</text>
+
+<!-- 모드 판단 -->
+<path d="M330 184L480 230L330 276L180 230Z" fill="#0a1428" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="226" fill="#f0e6d2" font-size="14" font-weight="700">로그인이 필요한</text>
+<text x="330" y="245" fill="#f0e6d2" font-size="14" font-weight="700">Supabase 모드인가?</text>
+<path d="M480 230H556" stroke="#c8aa6e" stroke-width="2" fill="none" marker-end="url(#ag)"/>
+<text x="518" y="222" fill="#a09b8c" font-size="12">아니오</text>
+<text x="344" y="296" fill="#a09b8c" font-size="12" text-anchor="start">예</text>
+<rect x="558" y="200" width="152" height="60" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="634" y="226" fill="#f0e6d2" font-size="14" font-weight="700">로컬 SQLite 모드</text>
+<text x="634" y="246" fill="#a09b8c" font-size="12">로그인 없음 · todo.db</text>
+<path d="M634 260V592H484" stroke="#c8aa6e" stroke-width="2" fill="none" marker-end="url(#ag)"/>
+<text x="644" y="420" fill="#a09b8c" font-size="12" text-anchor="start">로그인</text>
+<text x="644" y="436" fill="#a09b8c" font-size="12" text-anchor="start">없이 바로</text>
+
+<!-- 회원가입 · 로그인 (사람) -->
+<rect x="180" y="306" width="300" height="56" rx="8" fill="url(#gh)" stroke="#f0e6d2" stroke-width="2"/>
+<text x="330" y="330" fill="#010a13" font-size="15" font-weight="700">회원가입 → 로그인</text>
+<text x="330" y="350" fill="#3a2f14" font-size="12">이메일 · 비밀번호, 가입 뒤 다시 로그인</text>
+
+<!-- 가입 · 로그인 입력 검사 -->
+<rect x="180" y="392" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="416" fill="#f0e6d2" font-size="15" font-weight="700">가입 입력 검사</text>
+<text x="330" y="436" fill="#a09b8c" font-size="12">이메일 형식 · 비밀번호 8자 이상</text>
+<path d="M180 420H128" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<rect x="14" y="396" width="112" height="48" rx="6" fill="#2a0d14" stroke="#e84057" stroke-width="2"/>
+<text x="70" y="418" fill="#f0e6d2" font-size="13" font-weight="700">400 거절</text>
+<text x="70" y="435" fill="#e84057" font-size="11">형식이 틀림</text>
+
+<!-- Supabase Auth -->
+<rect x="180" y="478" width="300" height="56" rx="6" fill="url(#gb)" stroke="#0ac8b9" stroke-width="2"/>
+<text x="330" y="502" fill="#f0e6d2" font-size="15" font-weight="700">Supabase Auth</text>
+<text x="330" y="522" fill="#a09b8c" font-size="12">비밀번호는 Auth가 보관 · 토큰 발급</text>
+<path d="M180 506H128" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<rect x="14" y="482" width="112" height="48" rx="6" fill="#2a0d14" stroke="#e84057" stroke-width="2"/>
+<text x="70" y="504" fill="#f0e6d2" font-size="13" font-weight="700">401 로그인 실패</text>
+<text x="70" y="521" fill="#e84057" font-size="11">이메일·비밀번호</text>
+
+<!-- 할 일 조작 (사람) -->
+<rect x="180" y="564" width="300" height="56" rx="8" fill="url(#gh)" stroke="#f0e6d2" stroke-width="2"/>
+<text x="330" y="588" fill="#010a13" font-size="15" font-weight="700">할 일 추가 · 완료 · 삭제</text>
+<text x="330" y="608" fill="#3a2f14" font-size="12">검색 · 오늘 할 일 · 태그로 거르기</text>
+
+<!-- 토큰 확인 -->
+<rect x="180" y="650" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="674" fill="#f0e6d2" font-size="15" font-weight="700">로그인 토큰 확인</text>
+<text x="330" y="694" fill="#a09b8c" font-size="12">요청마다 확인 (로컬 모드는 건너뜀)</text>
+<path d="M180 678H128" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<rect x="14" y="654" width="112" height="48" rx="6" fill="#2a0d14" stroke="#e84057" stroke-width="2"/>
+<text x="70" y="676" fill="#f0e6d2" font-size="13" font-weight="700">401 거절</text>
+<text x="70" y="693" fill="#e84057" font-size="11">토큰 없음·틀림</text>
+
+<!-- 할 일 입력 검사 -->
+<rect x="180" y="736" width="300" height="56" rx="6" fill="url(#gb)" stroke="#c8aa6e" stroke-width="2"/>
+<text x="330" y="760" fill="#f0e6d2" font-size="15" font-weight="700">할 일 입력 검사</text>
+<text x="330" y="780" fill="#a09b8c" font-size="12">제목 필수 · 마감일 YYYY-MM-DD</text>
+<path d="M180 764H128" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<rect x="14" y="740" width="112" height="48" rx="6" fill="#2a0d14" stroke="#e84057" stroke-width="2"/>
+<text x="70" y="762" fill="#f0e6d2" font-size="13" font-weight="700">400 거절</text>
+<text x="70" y="779" fill="#e84057" font-size="11">제목 없음 등</text>
+
+<!-- DB -->
+<rect x="180" y="822" width="300" height="56" rx="6" fill="url(#gb)" stroke="#0ac8b9" stroke-width="2"/>
+<text x="330" y="846" fill="#f0e6d2" font-size="15" font-weight="700">DB 읽기 · 쓰기</text>
+<text x="330" y="866" fill="#a09b8c" font-size="12">RLS가 내 행만 허용 (로컬: todo.db)</text>
+<path d="M180 850H128" stroke="#e84057" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<rect x="14" y="826" width="112" height="48" rx="6" fill="#2a0d14" stroke="#e84057" stroke-width="2"/>
+<text x="70" y="848" fill="#f0e6d2" font-size="13" font-weight="700">404</text>
+<text x="70" y="865" fill="#e84057" font-size="11">없거나 남의 할 일</text>
+
+<!-- 결과 -->
+<rect x="180" y="908" width="300" height="56" rx="6" fill="#06262a" stroke="#0ac8b9" stroke-width="2"/>
+<text x="330" y="932" fill="#f0e6d2" font-size="15" font-weight="700">목록 다시 그리기</text>
+<text x="330" y="952" fill="#0ac8b9" font-size="12">새로고침 · 서버 재시작 뒤에도 남음</text>
+<path d="M480 936H600V606H484" stroke="#c8aa6e" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#ag)"/>
+<text x="606" y="780" fill="#c8aa6e" font-size="12" text-anchor="start">다음 조작</text>
+</g>
+</svg>
